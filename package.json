@@ -1,12 +1,12 @@
 {
-  "name": "@novitalabs/novita-mcp-server",
+  "name": "@iflow-mcp/novitalabs-novita-mcp-server",
   "version": "1.0.2",
   "description": "MCP server for interacting with Novita AI API",
   "license": "MIT",
   "type": "module",
   "main": "build/index.js",
   "bin": {
-    "novita-mcp-server": "dist/index.js"
+    "iflow-mcp-novitalabs-novita-mcp-server": "dist/index.js"
   },
   "files": [
     "dist"
